@@ -492,7 +492,7 @@ dependence parametrization if needed. The A-C<sub>i</sub> fitting can
 also be re-run with different parametrizations for all the datasets
 using the output from step 1.
 
-## Adding dark adapted leaf respiration data (optional)
+## Adding dark-adapted leaf respiration data (optional)
 
 If you measured the dark respiration of leaves you can also add them to
 the dataset. All you need is to include a file with as columns:
@@ -539,7 +539,7 @@ Bjørn-Helge Mevik and Ron Wehrens. The pls package: Principal component
 and partial least squares regression in R. Journal of Statistical
 Software, 18(2):1–24, 2007.
 
-### Adding a leaf sample information description csv file
+## Adding a leaf sample information description csv file
 
 A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
 to create a **‘SampleDetails’** dataframe with the folowing columns:
@@ -675,7 +675,7 @@ data files and if all the information can be merged together.
 This function is called in the last R file
 “4\_Import\_transform\_SampleDetails.R”
 
-### References
+## References
 
 Burnett, AC, Davidson, KJ, Serbin, SP, Rogers, A. The “one-point method”
 for estimating maximum carboxylation capacity of photosynthesis: A
