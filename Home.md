@@ -1,2 +1,2 @@
-Welcome to the GLobal Spectra Trait Initiative Wiki!
+Welcome to the Global Spectra Trait Initiative Wiki!
 
