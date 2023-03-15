@@ -2,7 +2,7 @@
 
 To contribute to the GSTI database, please send us an email (jlamour.sci at gmail.com, sserbin at bnl.gov, arogers at bnl.gov) or submit an issue in this github repository.
 
-**Required files: **
+**Required files**
 - Raw ACi data 
 - Reflectance data
 - Sample Information
