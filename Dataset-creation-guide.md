@@ -636,7 +636,7 @@ of fresh leaf by mass in % (0-100)</td>
 <td style="text-align: left;">Pot</td>
 <td style="text-align: left;">118.65</td>
 <td style="text-align: left;">2.59</td>
-<td style="text-align: left;">2.18</td>
+<td style="text-align: left;">21.8</td>
 <td style="text-align: left;">0.42</td>
 <td style="text-align: left;">3.5</td>
 <td style="text-align: left;">70</td>
