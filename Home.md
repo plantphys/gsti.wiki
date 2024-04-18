@@ -1,6 +1,6 @@
 # Welcome to the Global Spectra Trait Initiative Wiki!
 
-To contribute to the GSTI database, please send us an email (jlamour.sci at gmail.com, sserbin at bnl.gov, arogers at bnl.gov) or submit an issue in this github repository.
+To contribute to the GSTI database, please send us an email (jlamour.sci at gmail.com) or submit an issue in this github repository.
 
 **Required files**
 - Raw ACi data 
