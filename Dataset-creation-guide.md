@@ -1,10 +1,9 @@
-
 This guide provides a comprehensive overview of all the necessary steps
 to add a new dataset. The folder “Lamour\_et\_al\_2021” can be used as a
 template since the code within the folder has been commented and
 corresponds to each step outlined in this guide.
 
-An overview of the process and database organisation is presented
+An overview of the process and database organization is presented
 [here](https://github.com/TESTgroup-BNL/gsti/blob/main/Overal_data_curation.pdf).
 
 ## Creation of a Dataset folder
@@ -24,7 +23,7 @@ initiate the A-Ci curves. For example, did you wait for stability of the
 photosynthesis rate and stomatal conductance before starting the curve?
 What was the average acclimation time of the leaf within the leaf
 chamber? Also include this information if you used the “one point
-method” to estimate Vcmax (De Kauwe et al. 2016, Burnett et al. 2019).
+method” to estimate Vcmax (De Kauwe et al. 2016, Burnett et al. 2019).
 
 ## Adding a dataset description csv file
 
@@ -77,7 +76,7 @@ Serbin</td>
 Next-Generation Ecosystem Experiments (NGEE Tropics) project that is
 supported by the Office of Biological and Environmental Research in the
 Department of Energy, Office of Science, and through the United States
-Department of Energy contract No. DE-SC0012704 to Brookhaven National
+Department of Energy contract No. DE-SC0012704 to Brookhaven National
 Laboratory.</td>
 <td style="text-align: left;">10.15486/ngt/1781003,
 10.15486/ngt/1781004</td>
@@ -156,7 +155,7 @@ documentation (1 to 19)</td>
 </table>
 
 For the Biome\_number column, please chose a number within the list
-below. We chose to use the Olson et al. (2001) list of 14 natural Biomes
+below. We chose to use the Olson et al. (2001) list of 14 natural Biomes
 that we complemented with agricultural and managed biomes.
 
     Biomes=read.csv(file='Biomes.csv')
@@ -436,7 +435,7 @@ This codes produces a dataframe, called Bilan with the folowing columns:
 leaf</td>
 <td style="text-align: left;">Maximum rate of carboxylation at the
 reference temperature 25 degrees celcius calculated assuming infinite
-mesophyl conductance i.e. apparent Vcmax</td>
+mesophyl conductance i.e. apparent Vcmax</td>
 <td style="text-align: left;">Maximum rate of electron transport per
 leaf area at the reference temperature 25 degrees celcius calculated
 assuming infinite mesophyll conductance and saturating light</td>
@@ -478,7 +477,7 @@ curves</td>
 </table>
 
 It is also possible to estimate V<sub>cmax25</sub> by the one point
-method (De Kauwe et al. 2016; Burnett et al. 2019).In that case, the
+method (De Kauwe et al. 2016; Burnett et al. 2019).In that case, the
 measurements should be done at saturating irradiance in ambient
 CO<sub>2</sub> conditions. You can use the function f.fit\_One\_Point()
 to estimate V<sub>cmax25</sub>. It will produce the exact same data
@@ -492,7 +491,7 @@ dependence parametrization if needed. The A-C<sub>i</sub> fitting can
 also be re-run with different parametrizations for all the datasets
 using the output from step 1.
 
-## Adding dark-adapted leaf respiration data (optional)
+## Adding dark adapted leaf respiration data (optional)
 
 If you measured the dark respiration of leaves you can also add them to
 the dataset. All you need is to include a file with as columns:
@@ -520,17 +519,27 @@ with four columns:
 -   SampleID which has to be consistent with the previous files for each
     leaf,
 
--   Spectrometer, which informs what was the spectrometer model used (SE
-    PSR+ 3500, SVC HR-1024i, SVC XHR-1024i, ASD FieldSpec 3, ASD
-    FieldSpec 4, ASD FieldSpec 4 Hi-Res, …)
+-   Spectrometer, the spectrometer model used (SE PSR+ 3500, SVC
+    HR-1024i, SVC XHR-1024i, ASD FieldSpec 3, ASD FieldSpec 4, ASD
+    FieldSpec 4 Hi-Res, …)
 
--   Leaf\_clip, which informs what was the leaf clip used (SVC LC-RP,
-    SVC LC-RP Pro, ASD Leaf Clip, …)
+-   Probe\_type, the type of probe (Integrating sphere, Leaf clip,
+    Imager)
+
+-   Probe\_model, the reference of the probe model (SVC LC-RP, SVC
+    LC-RP Pro, ASD Leaf Clip, …)
+
+-   Spectra\_trait\_pairing, a column that explains how the gas exchange
+    information is paired with the spectral data. If the gas exchange
+    and leaf spectra were measured in the same leaf, choose “Same”. If
+    they were measured in similar leaves, choose “Similar”. Finally, if
+    hyperspectral data was measured at the plant scale (and paired to
+    gas exchange at the leaf scale), choose “Plant scale”.
 
 -   Reflectance, which is a matrix with the Reflectance in column
     expressed in percent from 0 to 100.
 
-We use a matrix in the column Reflectance, folowing the “pls” package
+We use a matrix in the column Reflectance, following the “pls” package
 requirement (Mevik & Wehrens, 2007). More information is given in the
 “pls” package documentation and manual
 (<https://cran.r-project.org/web/packages/pls/vignettes/pls-manual.pdf>)
@@ -539,19 +548,19 @@ Bjørn-Helge Mevik and Ron Wehrens. The pls package: Principal component
 and partial least squares regression in R. Journal of Statistical
 Software, 18(2):1–24, 2007.
 
-## Adding a leaf sample information description csv file
+### Adding a leaf sample information description csv file
 
 A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
-to create a **‘SampleDetails’** dataframe with the folowing columns:
+to create a **‘SampleDetails’** dataframe with the following columns:
 
     SampleDetails=read.csv(file='SampleDetails.csv')
     knitr::kable(SampleDetails)
 
-<table style="width:100%;">
+<table>
 <colgroup>
 <col style="width: 4%" />
 <col style="width: 2%" />
-<col style="width: 1%" />
+<col style="width: 2%" />
 <col style="width: 6%" />
 <col style="width: 17%" />
 <col style="width: 6%" />
@@ -586,16 +595,16 @@ to create a **‘SampleDetails’** dataframe with the folowing columns:
 <tr class="odd">
 <td style="text-align: left;">Identifier of the measured leaf</td>
 <td style="text-align: left;">Name of the dataset</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Name of the site</td>
 <td style="text-align: left;">Full species name, for example Cecropia
 insignis</td>
 <td style="text-align: left;">Was the leaf at the top of the canopy and
-usually receiving light (sun) or a shaded leaf? Chose between Sun, Shade
-or leave empty</td>
+usually receiving light (sun) or a shaded leaf? Choose between Sun,
+Shade or leave empty</td>
 <td style="text-align: left;">Leaf phenological stage (Young, Mature,
 Old)</td>
-<td style="text-align: left;">Chose between Wild or Agricultural</td>
-<td style="text-align: left;">Please chose between natural ground, pot,
+<td style="text-align: left;">Choose between Wild or Agricultural</td>
+<td style="text-align: left;">Please choose between natural ground, pot,
 or managed ground (Natural, Pot, Managed)</td>
 <td style="text-align: left;">Leaf dry mass per unit area in g m-2</td>
 <td style="text-align: left;">Nitrogen content of leaf per unit leaf
@@ -641,6 +650,22 @@ of fresh leaf by mass in % (0-100)</td>
 <td style="text-align: left;">3.5</td>
 <td style="text-align: left;">70</td>
 </tr>
+<tr class="even">
+<td style="text-align: left;">W9_932</td>
+<td style="text-align: left;">Ting_et_al_2013</td>
+<td style="text-align: left;">AAPF</td>
+<td style="text-align: left;">Oryza sativa</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: left;">Mature</td>
+<td style="text-align: left;">Agricultural</td>
+<td style="text-align: left;">Pot</td>
+<td style="text-align: left;">101.81</td>
+<td style="text-align: left;">3.28</td>
+<td style="text-align: left;">32.2</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: left;">NA</td>
+</tr>
 </tbody>
 </table>
 
@@ -675,7 +700,7 @@ data files and if all the information can be merged together.
 This function is called in the last R file
 “4\_Import\_transform\_SampleDetails.R”
 
-## References
+### References
 
 Burnett, AC, Davidson, KJ, Serbin, SP, Rogers, A. The “one-point method”
 for estimating maximum carboxylation capacity of photosynthesis: A
