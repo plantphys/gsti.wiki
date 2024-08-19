@@ -19,19 +19,19 @@ natural or agricultural), and plant status (e.g., stressed or not
 stressed).
 
 In addition, please include details about your stability criterion to
-initiate the A-Ci curves. For example, did you wait for stability of the
+initiate the A-Ci curves. For example, did you wait for the stability of the
 photosynthesis rate and stomatal conductance before starting the curve?
 What was the average acclimation time of the leaf within the leaf
 chamber? Also include this information if you used the “one point
 method” to estimate Vcmax (De Kauwe et al. 2016, Burnett et al. 2019).
 
-## Adding a dataset description csv file
+## Adding a dataset description CSV file
 
-Within each dataset folder, a csv file called **Description.csv** has to
+Within each dataset folder, a CSV file called **Description.csv** has to
 be included.
 
 This file will be used to list the authors, associated papers, and
-acknowledgements.
+acknowledgments.
 
     Description=read.csv(file='Description.csv')
     knitr::kable(Description)
@@ -90,14 +90,14 @@ class="email">jlamour.sci@gmail.com</a></td>
 </tbody>
 </table>
 
-## Adding a site description csv file
+## Adding a site description CSV file
 
 A file named **Site.csv** must be included in the dataset folder with
 the columns listed below. The latitude and longitude coordinates will be
 used to position the dataset on a world map.
 
-If you have different sites for the same dataset with wide difference in
-positions that makes a difference on a world map or if this includes
+If you have different sites for the same dataset with wide differences in
+positions that make a difference on a world map or if this includes
 different biomes, you can add several rows to your Site.csv file.
 
     Site=read.csv(file='Site.csv')
@@ -154,7 +154,7 @@ documentation (1 to 19)</td>
 </tbody>
 </table>
 
-For the Biome\_number column, please chose a number within the list
+For the Biome\_number column, please choose a number within the list
 below. We chose to use the Olson et al. (2001) list of 14 natural Biomes
 that we complemented with agricultural and managed biomes.
 
@@ -272,17 +272,16 @@ made several A-C<sub>i</sub> curves on the same leaf we recommend to
 only keep the best one. We decided to use a column SampleID\_num in
 addition to the SampleID column. SampleID should correspond to the
 original identifier of the leaves in the raw dataset which is often a
-complex string. The column SampleID\_num should be an integer. We made
-the choice to use the SampleID\_num to facilitate the QAQC of the curves
-and the ploting of the figures.
+complex string. The column SampleID\_num should be an integer. We chose to use the SampleID\_num to facilitate the QAQC of the curves
+and the plotting of the figures.
 
 The A-C<sub>i</sub> data should be cleaned from spurious measurements
 and points that would bias V<sub>cmax</sub> or J<sub>max</sub>
 estimation should not be included. If several measurements were taken at
-a given Ci, please only chose one so each Ci has the same number of
+a given Ci, please only choose one so each Ci has the same number of
 measurements. We are usually quite conservative on the quality analysis
 and only keep the curves where the estimation of V<sub>cmax</sub> will
-be good. If we have doubts on the quality of the data we tend to remove
+be good. If we have doubts about the quality of the data we tend to remove
 them from the final curated data.
 
 The curated A-C<sub>i</sub> data should be present in the dataset folder
@@ -291,7 +290,7 @@ the A-C<sub>i</sub> data in a data.frame with at least the columns
 listed in the table below.
 
 Note that we include in the dataset folder the raw data, as well as the
-R code used to read, import and transform the raw data. All those
+R code is used to read, import, and transform the raw data. All those
 preliminary steps are made in two R codes called
 **‘0\_Import\_transform\_ACi\_data.R’** and
 **‘1\_QaQc\_curated\_ACi.R’**.
@@ -368,7 +367,7 @@ and
 
 -   2\_ACi\_fitting\_best\_model.pdf
 
-The first three pdf show the fitting of each A-C<sub>i</sub> curves when
+The first three pdf show the fitting of each A-C<sub>i</sub> curve when
 including the rate of maximum carboxylation (A<sub>c</sub>), the rate of
 electron transport (A<sub>j</sub>) and the rate of triose phosphate
 utilization (A<sub>p</sub>).
@@ -381,12 +380,12 @@ V<sub>cmax25</sub> and R<sub>day25</sub> are the only parameters
 estimated. If the model with the best AIC is A<sub>c</sub> +
 A<sub>j</sub>, then J<sub>max25</sub> is also estimated.
 TPU<sub>25</sub> is estimated if A<sub>c</sub>, A<sub>j</sub> and
-A<sub>p</sub> are limiting. In all cases, transition between the
-A<sub>c</sub>, A<sub>j</sub>, and A<sub>p</sub> rates is determined
+A<sub>p</sub> are limiting. In all cases, the transition between the
+A<sub>c</sub>, A<sub>j</sub>, and A<sub>p</sub> rates are determined
 automatically by the fitting procedure to avoid manual and somehow
 subjective choices in the transitions.
 
-This codes produces a dataframe, called Bilan with the folowing columns:
+This code produces a dataframe, called Bilan with the following columns:
 
     Bilan=read.csv(file='Bilan.csv',header = TRUE)
     knitr::kable(Bilan)
@@ -434,13 +433,13 @@ This codes produces a dataframe, called Bilan with the folowing columns:
 <td style="text-align: left;">Integer Identifier of the measured
 leaf</td>
 <td style="text-align: left;">Maximum rate of carboxylation at the
-reference temperature 25 degrees celcius calculated assuming infinite
-mesophyl conductance i.e. apparent Vcmax</td>
+reference temperature 25 degrees Celsius calculated assuming infinite
+mesophyll conductance i.e. apparent Vcmax</td>
 <td style="text-align: left;">Maximum rate of electron transport per
-leaf area at the reference temperature 25 degrees celcius calculated
+leaf area at the reference temperature of 25 degrees Celcius calculated
 assuming infinite mesophyll conductance and saturating light</td>
 <td style="text-align: left;">Triose phosphate utilization rate per leaf
-area at the reference temperature 25 degrees celcius</td>
+area at the reference temperature of 25 degrees celcius</td>
 <td style="text-align: left;">CO2 release from the leaf in the light at
 the reference temperature of 25 degrees celcius</td>
 <td style="text-align: left;">Standard error of Vcmax25 estimation</td>
@@ -476,7 +475,7 @@ curves</td>
 </tbody>
 </table>
 
-It is also possible to estimate V<sub>cmax25</sub> by the one point
+It is also possible to estimate V<sub>cmax25</sub> by the one-point
 method (De Kauwe et al. 2016; Burnett et al. 2019).In that case, the
 measurements should be done at saturating irradiance in ambient
 CO<sub>2</sub> conditions. You can use the function f.fit\_One\_Point()
@@ -485,13 +484,13 @@ frame as when using the function f.fit\_Aci.
 
 Importantly, the same temperature correction is used for all the
 datasets to estimate the parameters at 25°C. Since the Tleaf is also
-given in the output of the table, it will be possible to re estimate the
+given in the output of the table, it will be possible to re-estimate the
 parameters at the leaf temperature and to try other temperature
-dependence parametrization if needed. The A-C<sub>i</sub> fitting can
+dependence parameterizations if needed. The A-C<sub>i</sub> fitting can
 also be re-run with different parametrizations for all the datasets
 using the output from step 1.
 
-## Adding dark adapted leaf respiration data (optional)
+## Adding dark-adapted leaf respiration data (optional)
 
 If you measured the dark respiration of leaves you can also add them to
 the dataset. All you need is to include a file with as columns:
@@ -501,11 +500,11 @@ the dataset. All you need is to include a file with as columns:
 -   Rdark (the dark respiration value, in micromol m-2 s-1, which
     corresponds to the CO2 release from the leaf in the dark, at
     measurement temperature, reported as a positive value)
--   Tleaf\_Rdark, in degree celcius, the measurement leaf temperature
+-   Tleaf\_Rdark, in degrees Celsius, the leaf temperature
 
 ## Adding the leaf spectra data
 
-The spectral information is ideally a full range reflectance measurement
+The spectral information is ideally a full-range reflectance measurement
 (350 nm to 2500 nm) with a 1 nm resolution.
 
 If you don’t have values for all the wavelengths (for example from 350
@@ -683,7 +682,7 @@ the leaf water content, LWC, corresponds to (fresh weight - dry weight)
 
 For the species name, please write “Genus species”, for exemple
 Cercropia insignis. If you know the genus but not the species, write for
-example “Cecropia species”. If you dont know the genus, write “Family
+example “Cecropia species”. If you do not know the genus, write “Family
 genus” for example (Urticaceae genus). If you don’t know anything, well
 you can write “Unknown”.
 
