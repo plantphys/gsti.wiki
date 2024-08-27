@@ -4,7 +4,7 @@ template since the code within the folder has been commented and
 corresponds to each step outlined in this guide.
 
 An overview of the process and database organization is presented
-[here](https://github.com/plantphys/gsti/blob/main/Documentation/Overal_data_curation.pdf).
+[here](https://github.com/plantphys/gsti/blob/main/Documentation/Overall_data_curation.pdf).
 
 ## Creation of a Dataset folder
 
