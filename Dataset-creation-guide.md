@@ -33,9 +33,6 @@ be included.
 This file will be used to list the authors, associated papers, and
 acknowledgments.
 
-    Description=read.csv(file='Description.csv')
-    knitr::kable(Description)
-
 <table>
 <colgroup>
 <col style="width: 2%" />
@@ -100,8 +97,6 @@ If you have different sites for the same dataset with wide differences in
 positions that make a difference on a world map or if this includes
 different biomes, you can add several rows to your Site.csv file.
 
-    Site=read.csv(file='Site.csv')
-    knitr::kable(Site)
 
 <table>
 <colgroup>
@@ -157,9 +152,6 @@ documentation (1 to 19)</td>
 For the Biome\_number column, please choose a number within the list
 below. We chose to use the Olson et al. (2001) list of 14 natural Biomes
 that we complemented with agricultural and managed biomes.
-
-    Biomes=read.csv(file='Biomes.csv')
-    knitr::kable(Biomes)
 
 <table>
 <colgroup>
@@ -295,8 +287,6 @@ preliminary steps are made in two R codes called
 **‘0\_Import\_transform\_ACi\_data.R’** and
 **‘1\_QaQc\_curated\_ACi.R’**.
 
-    Aci_data=read.csv(file='Aci_data.csv')
-    knitr::kable(Aci_data)
 
 <table>
 <colgroup>
@@ -386,9 +376,6 @@ automatically by the fitting procedure to avoid manual and somehow
 subjective choices in the transitions.
 
 This code produces a dataframe, called Bilan with the following columns:
-
-    Bilan=read.csv(file='Bilan.csv',header = TRUE)
-    knitr::kable(Bilan)
 
 <table style="width:100%;">
 <colgroup>
@@ -551,9 +538,6 @@ Software, 18(2):1–24, 2007.
 
 A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
 to create a **‘SampleDetails’** dataframe with the following columns:
-
-    SampleDetails=read.csv(file='SampleDetails.csv')
-    knitr::kable(SampleDetails)
 
 <table>
 <colgroup>
