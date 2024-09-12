@@ -408,7 +408,7 @@ This code produces a dataframe, called Bilan with the following columns:
 <th style="text-align: left;">StdError_TPU25</th>
 <th style="text-align: left;">StdError_Rday25</th>
 <th style="text-align: left;">Tleaf</th>
-<th style="text-align: left;">Sigma</th>
+<th style="text-align: left;">sigma</th>
 <th style="text-align: left;">AIC</th>
 <th style="text-align: left;">Model</th>
 <th style="text-align: left;">Vcmax_method</th>
