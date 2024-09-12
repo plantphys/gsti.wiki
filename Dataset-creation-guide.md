@@ -266,7 +266,7 @@ preliminary steps are made in two R codes called
   <tr>
    <th style="text-align:left;"> SampleID </th>
    <th style="text-align:left;"> SampleID_num </th>
-   <th style="text-align:left;"> record </th>
+   <th style="text-align:left;"> Record </th>
    <th style="text-align:left;"> A </th>
    <th style="text-align:left;"> Ci </th>
    <th style="text-align:left;"> Patm </th>
