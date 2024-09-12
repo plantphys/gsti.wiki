@@ -261,54 +261,43 @@ preliminary steps are made in two R codes called
 **‘0\_Import\_transform\_ACi\_data.R’** and
 **‘1\_QaQc\_curated\_ACi.R’**.
 
-
 <table>
-<colgroup>
-<col style="width: 10%" />
-<col style="width: 13%" />
-<col style="width: 8%" />
-<col style="width: 10%" />
-<col style="width: 13%" />
-<col style="width: 7%" />
-<col style="width: 26%" />
-<col style="width: 8%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">SampleID</th>
-<th style="text-align: left;">SampleID_num</th>
-<th style="text-align: left;">Record</th>
-<th style="text-align: left;">A</th>
-<th style="text-align: left;">Ci</th>
-<th style="text-align: left;">Patm</th>
-<th style="text-align: left;">Qin</th>
-<th style="text-align: left;">Tleaf</th>
-</tr>
-</thead>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> SampleID </th>
+   <th style="text-align:left;"> SampleID_num </th>
+   <th style="text-align:left;"> record </th>
+   <th style="text-align:left;"> A </th>
+   <th style="text-align:left;"> Ci </th>
+   <th style="text-align:left;"> Patm </th>
+   <th style="text-align:left;"> Qin </th>
+   <th style="text-align:left;"> Tleaf </th>
+   <th style="text-align:left;"> gsw </th>
+  </tr>
+ </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;">Identifier of the measured leaf</td>
-<td style="text-align: left;">Integer Identifier of the measured
-leaf</td>
-<td style="text-align: left;">Observation record number</td>
-<td style="text-align: left;">Net CO2 exchange per leaf area</td>
-<td style="text-align: left;">Intercellular CO2 concentration in
-air</td>
-<td style="text-align: left;">Atmospheric pressure</td>
-<td style="text-align: left;">In chamber photosynthetic flux density
-incident on the leaf in quanta per area</td>
-<td style="text-align: left;">Leaf surface temperature</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Integer</td>
-<td style="text-align: left;">Integer</td>
-<td style="text-align: left;">micromol m-2 s-1</td>
-<td style="text-align: left;">micromol mol-1</td>
-<td style="text-align: left;">kPa</td>
-<td style="text-align: left;">micromol m-2 s-1</td>
-<td style="text-align: left;">degrees celcius</td>
-</tr>
+  <tr>
+   <td style="text-align:left;"> Identifier of the measured leaf </td>
+   <td style="text-align:left;"> Integer Identifier of the measured leaf </td>
+   <td style="text-align:left;"> Observation record number </td>
+   <td style="text-align:left;"> Net CO2 exchange per leaf area </td>
+   <td style="text-align:left;"> Intercellular CO2 concentration in air </td>
+   <td style="text-align:left;"> Atmospheric pressure </td>
+   <td style="text-align:left;"> In chamber photosynthetic flux density incident on the leaf in quanta per area </td>
+   <td style="text-align:left;"> Leaf surface temperature </td>
+   <td style="text-align:left;"> Stomatal conductance to water vapor per leaf area </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;"> micromol m-2 s-1 </td>
+   <td style="text-align:left;"> micromol mol-1 </td>
+   <td style="text-align:left;"> kPa </td>
+   <td style="text-align:left;"> micromol m-2 s-1 </td>
+   <td style="text-align:left;"> degrees celcius </td>
+   <td style="text-align:left;"> mmol m-2 s-1 </td>
+  </tr>
 </tbody>
 </table>
 
