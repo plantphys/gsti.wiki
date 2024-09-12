@@ -374,7 +374,7 @@ This code produces a dataframe, called Bilan with the following columns:
 <th style="text-align: left;">sigma</th>
 <th style="text-align: left;">AIC</th>
 <th style="text-align: left;">Model</th>
-<th style="text-align: left;">Vcmax_method</th>
+<th style="text-align: left;">Fitting_method</th>
 </tr>
 </thead>
 <tbody>
@@ -407,7 +407,7 @@ curves</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
-<td style="text-align: left;">Integer</td>
+<td style="text-align: left;"></td>
 <td style="text-align: left;">micromol m-2 s-1</td>
 <td style="text-align: left;">micromol m-2 s-1</td>
 <td style="text-align: left;">micromol m-2 s-1</td>
