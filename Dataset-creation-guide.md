@@ -34,56 +34,30 @@ This file will be used to list the authors, associated papers, and
 acknowledgments.
 
 <table>
-<colgroup>
-<col style="width: 2%" />
-<col style="width: 13%" />
-<col style="width: 39%" />
-<col style="width: 10%" />
-<col style="width: 30%" />
-<col style="width: 3%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Dataset_name</th>
-<th style="text-align: left;">Authors</th>
-<th style="text-align: left;">Acknowledgment</th>
-<th style="text-align: left;">Dataset_DOI</th>
-<th style="text-align: left;">Publication_Citation</th>
-<th style="text-align: left;">Contact_email</th>
-</tr>
-</thead>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Authors </th>
+   <th style="text-align:left;"> Acknowledgment </th>
+   <th style="text-align:left;"> Dataset_DOI </th>
+   <th style="text-align:left;"> Publication_DOI </th>
+   <th style="text-align:left;"> Email </th>
+  </tr>
+ </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;">Dataset name</td>
-<td style="text-align: left;">List of authors of the dataset</td>
-<td style="text-align: left;">Acknowledgement of funding and help to
-generate the dataset</td>
-<td style="text-align: left;">Digital Object Identifier (DOI) associated
-with the dataset if the dataset was published</td>
-<td style="text-align: left;">Full citation associated with the paper
-that uses the dataset</td>
-<td style="text-align: left;">Contact email for the dataset</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Lamour_et_al_2021</td>
-<td style="text-align: left;">Julien Lamour, Kenneth J. Davidson, Kim S.
-Ely, Jeremiah A. Anderson, Alistair Rogers, Jin Wu , Shawn P.
-Serbin</td>
-<td style="text-align: left;">This work was supported by the
-Next-Generation Ecosystem Experiments (NGEE Tropics) project that is
-supported by the Office of Biological and Environmental Research in the
-Department of Energy, Office of Science, and through the United States
-Department of Energy contract No. DE-SC0012704 to Brookhaven National
-Laboratory.</td>
-<td style="text-align: left;">10.15486/ngt/1781003,
-10.15486/ngt/1781004</td>
-<td style="text-align: left;">Julien Lamour, Kenneth J. Davidson, Kim S.
-Ely, Jeremiah A. Anderson, Alistair Rogers, Jin Wu , Shawn P. Serbin.
-Rapid estimation of photosynthetic leaf traits of tropical plants in
-diverse environmental conditions using reflectance spectroscopy</td>
-<td style="text-align: left;"><a href="mailto:jlamour.sci@gmail.com"
-class="email">jlamour.sci@gmail.com</a></td>
-</tr>
+  <tr>
+   <td style="text-align:left;"> List of authors of the dataset </td>
+   <td style="text-align:left;"> Acknowledgement of funding and help to generate the dataset </td>
+   <td style="text-align:left;"> Digital Object Identifier (DOI) associated with the dataset if the dataset was published </td>
+   <td style="text-align:left;"> Digital Object Identifier (DOI) associated with a publication </td>
+   <td style="text-align:left;"> Contact email for the dataset </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Julien Lamour, Kenneth J. Davidson, Kim S. Ely, Jeremiah A. Anderson, Alistair Rogers, Jin Wu , Shawn P. Serbin </td>
+   <td style="text-align:left;"> This work was supported by the Next-Generation Ecosystem Experiments (NGEE Tropics) project that is supported by the Office of Biological and Environmental Research in the Department of Energy, Office of Science, and through the United States Department of Energy contract No. DE-SC0012704 to Brookhaven National Laboratory. </td>
+   <td style="text-align:left;"> 10.15486/ngt/1781003, 10.15486/ngt/1781004 </td>
+   <td style="text-align:left;"> Julien Lamour, Kenneth J. Davidson, Kim S. Ely, Jeremiah A. Anderson, Alistair Rogers, Jin Wu , Shawn P. Serbin. Rapid estimation of photosynthetic leaf traits of tropical plants in diverse environmental conditions using reflectance spectroscopy </td>
+   <td style="text-align:left;"> jlamour.sci@gmail.com </td>
+  </tr>
 </tbody>
 </table>
 
