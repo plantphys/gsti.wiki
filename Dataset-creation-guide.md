@@ -55,7 +55,7 @@ acknowledgments.
    <td style="text-align:left;"> Julien Lamour, Kenneth J. Davidson, Kim S. Ely, Jeremiah A. Anderson, Alistair Rogers, Jin Wu , Shawn P. Serbin </td>
    <td style="text-align:left;"> This work was supported by the Next-Generation Ecosystem Experiments (NGEE Tropics) project that is supported by the Office of Biological and Environmental Research in the Department of Energy, Office of Science, and through the United States Department of Energy contract No. DE-SC0012704 to Brookhaven National Laboratory. </td>
    <td style="text-align:left;"> 10.15486/ngt/1781003, 10.15486/ngt/1781004 </td>
-   <td style="text-align:left;"> Julien Lamour, Kenneth J. Davidson, Kim S. Ely, Jeremiah A. Anderson, Alistair Rogers, Jin Wu , Shawn P. Serbin. Rapid estimation of photosynthetic leaf traits of tropical plants in diverse environmental conditions using reflectance spectroscopy </td>
+   <td style="text-align:left;"> 10.1371/journal.pone.0258791 </td>
    <td style="text-align:left;"> jlamour.sci@gmail.com </td>
   </tr>
 </tbody>
