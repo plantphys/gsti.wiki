@@ -6,7 +6,7 @@ corresponds to each step outlined in this guide.
 An overview of the process and database organization is presented
 [here](https://github.com/plantphys/gsti/blob/main/Documentation/Overall_data_curation.pdf).
 
-## Creation of a Dataset folder
+## 1) Creation of a Dataset folder
 
 Each dataset should be put into a folder named “Names\_Year” for example
 “Serbin\_et\_al\_2019”. Please, also include any article associated with
@@ -223,7 +223,7 @@ scrub</td>
 </tbody>
 </table>
 
-## Adding the gas exchange A-C<sub>i</sub> data to the dataset folder
+## 2) Adding the gas exchange A-C<sub>i</sub> data to the dataset folder
 
 The aim of this project is to include the raw A-C<sub>i</sub> data so
 that we can fit the curves and estimate V<sub>cmax</sub> using the same
@@ -301,7 +301,7 @@ preliminary steps are made in two R codes called
 </tbody>
 </table>
 
-## Fitting the A-C<sub>i</sub> data to estimate the photosynthetic traits
+## 3) Fitting the A-C<sub>i</sub> data to estimate the photosynthetic traits
 
 Estimation of V<sub>cmax</sub> is done in the **‘2\_Fit\_ACi.R’** code
 included in each dataset folder. This code calls the function
@@ -440,7 +440,7 @@ dependence parameterizations if needed. The A-C<sub>i</sub> fitting can
 also be re-run with different parametrizations for all the datasets
 using the output from step 1.
 
-## Adding dark-adapted leaf respiration data (optional)
+## 4) Adding dark-adapted leaf respiration data (optional)
 
 If you measured the dark respiration of leaves you can also add them to
 the dataset. All you need is to include a file with as columns:
@@ -452,7 +452,7 @@ the dataset. All you need is to include a file with as columns:
     measurement temperature, reported as a positive value)
 -   Tleaf\_Rdark, in degrees Celsius, the leaf temperature
 
-## Adding the leaf spectra data
+## 5) Adding the leaf spectra data
 
 The spectral information is ideally a full-range reflectance measurement
 (350 nm to 2500 nm) with a 1 nm resolution.
@@ -497,7 +497,7 @@ Bjørn-Helge Mevik and Ron Wehrens. The pls package: Principal component
 and partial least squares regression in R. Journal of Statistical
 Software, 18(2):1–24, 2007.
 
-### Adding a leaf sample information description csv file
+### 6) Adding a leaf sample information description csv file
 
 A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
 to create a **‘SampleDetails’** dataframe with the following columns:
@@ -636,7 +636,7 @@ you can write “Unknown”.
 The SampleDetails dataframe is stored in the Rdata file
 **‘4\_SampleDetails.Rdata’**.
 
-## Checking the overall dataset information
+## 7) Checking the overall dataset information
 
 The function “f.Check\_data()” can be used to validate that the format
 of the curated dataset is correct and that all the required files are
