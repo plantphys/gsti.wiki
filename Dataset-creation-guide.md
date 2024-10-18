@@ -345,7 +345,7 @@ subjective choices in the transitions.
 
 This code produces a dataframe, called Bilan with the following columns:
 
-**Table 5 Table produced by the A-Ci fitting **
+**Table 5 Table produced by the A-Ci fitting**
 <table style="width:100%;">
 <colgroup>
 <col style="width: 3%" />
