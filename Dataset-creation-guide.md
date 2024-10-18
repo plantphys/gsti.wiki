@@ -33,6 +33,7 @@ be included.
 This file will be used to list the authors, associated papers, and
 acknowledgments.
 
+**Table 1 Required Description.csv file**
 <table>
  <thead>
   <tr>
@@ -71,7 +72,7 @@ If you have different sites for the same dataset with wide differences in
 positions that make a difference on a world map or if this includes
 different biomes, you can add several rows to your Site.csv file.
 
-
+**Table 2 Required Site.scv file**
 <table>
 <colgroup>
 <col style="width: 30%" />
@@ -127,6 +128,8 @@ For the Biome\_number column, please choose a number within the list
 below. We chose to use the Olson et al. (2001) list of 14 natural Biomes
 that we complemented with agricultural and managed biomes.
 
+
+**Table 3 Olson et al. 2011 list of ecosystems of the world, adapted to add managed biomes**
 <table>
 <colgroup>
 <col style="width: 82%" />
@@ -261,6 +264,8 @@ preliminary steps are made in two R codes called
 **‘0\_Import\_transform\_ACi\_data.R’** and
 **‘1\_QaQc\_curated\_ACi.R’**.
 
+
+**Table 4 Required column names and units for A-Ci data**
 <table>
  <thead>
   <tr>
@@ -443,7 +448,7 @@ using the output from step 1.
 ## 6) Adding dark-adapted leaf respiration data (optional)
 
 If you measured the dark respiration of leaves you can also add them to
-the dataset. All you need is to include a file with as columns:
+the dataset. All you need is to include a file with the following columns:
 
 -   SampleID (the leaf identifier that is used everywhere to link
     different data)
@@ -502,6 +507,7 @@ Software, 18(2):1–24, 2007.
 A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
 to create a **‘SampleDetails’** dataframe with the following columns:
 
+**Table 5 **
 <table>
 <colgroup>
 <col style="width: 4%" />
