@@ -675,3 +675,13 @@ the World: A New Map of Life on Earth: A new global map of terrestrial
 ecoregions provides an innovative tool for conserving biodiversity,
 BioScience, Volume 51, Issue 11, November 2001, Pages 933–938,
 <https://doi.org/10.1641/0006-3568(2001)051%5B0933:TEOTWA%5D2.0.CO;2>
+
+
+<table border=1>
+<tr> <th>  </th> <th> SampleID </th> <th> Dataset_name </th> <th> Site_name </th> <th> Species </th> <th> Sun_Shade </th> <th> Phenological_stage </th> <th> Photosynthetic_pathway </th> <th> Plant_type </th> <th> Soil </th> <th> LMA </th> <th> Narea </th> <th> Nmass </th> <th> Parea </th> <th> Pmass </th> <th> LWC </th>  </tr>
+  <tr> <td align="right"> 1 </td> <td> Identifier of the measured leaf </td> <td> Name of the dataset </td> <td> Name of the site </td> <td> Full species name, for example Cecropia insignis </td> <td> Was the leaf at the top of the canopy and usually receiving light (sun) or a shaded leaf? Choose between Sun, Shade or leave empty </td> <td> Leaf phenological stage (Young, Mature, Old) </td> <td> Leaf photosynthetic pathway (C3, C4, C2, CAM) </td> <td> Choose between Wild or Agricultural </td> <td> Please choose between natural ground, pot, or managed ground (Natural, Pot, Managed) </td> <td> Leaf dry mass per unit area in g m-2 </td> <td> Nitrogen content of leaf per unit leaf area in g m-2 </td> <td> Nitrogen content of leaf by dry mass in mg g-1 </td> <td> Phosphorus content of leaf per unit leaf area in g m-2 </td> <td> Phosophorus content of leaf by dry mass in mg g-1 </td> <td> Leaf water content. Percent water content of fresh leaf by mass in % (0-100) </td> </tr>
+  <tr> <td align="right"> 2 </td> <td> BNL20202 </td> <td> Davidson_et_al_2020 </td> <td> SLZ </td> <td> Cecropia insignis </td> <td> Sun </td> <td> Mature </td> <td> C3 </td> <td> Wild </td> <td> Natural </td> <td> 90.24 </td> <td> 2.35 </td> <td> 26 </td> <td> 0.27 </td> <td> 3 </td> <td> 62 </td> </tr>
+  <tr> <td align="right"> 3 </td> <td> BNL10101 </td> <td> Burnett_et_al_2018 </td> <td> BNL </td> <td> Cucurbit pepo </td> <td> Sun </td> <td> Old </td> <td> C3 </td> <td> Agricultural </td> <td> Pot </td> <td> 118.65 </td> <td> 2.59 </td> <td> 21.8 </td> <td> 0.42 </td> <td> 3.5 </td> <td> 70 </td> </tr>
+  <tr> <td align="right"> 4 </td> <td> W9_932 </td> <td> Ting_et_al_2013 </td> <td> AAPF </td> <td> Oryza sativa </td> <td>  </td> <td> Mature </td> <td> C3 </td> <td> Agricultural </td> <td> Pot </td> <td> 101.81 </td> <td> 3.28 </td> <td> 32.2 </td> <td>  </td> <td>  </td> <td>  </td> </tr>
+   </table>
+
