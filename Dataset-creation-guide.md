@@ -503,7 +503,7 @@ Bjørn-Helge Mevik and Ron Wehrens. The pls package: Principal component
 and partial least squares regression in R. Journal of Statistical
 Software, 18(2):1–24, 2007.
 
-### 8) Adding a leaf sample information description csv file
+## 8) Adding a leaf sample information description csv file
 
 A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
 to create a **‘SampleDetails’** dataframe with the following columns:
