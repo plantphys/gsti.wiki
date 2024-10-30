@@ -523,7 +523,7 @@ with the identifier used for the gas exchange and for the spectra as the
 SampleID will be used to merge all the different data.
 
 The first columns have to be filled (SampleID, Dataset\_name,
-Site\_name, Species, Sun\_Shade, Phenological\_stage, Plant\_type,
+Site\_name, Species, Sun\_Shade, Phenological\_stage, Photosynthetic\_pathway, Plant\_type,
 Soil), the columns related to the leaf traits can be left empty if you
 don’t have the data (LMA, Narea, Nmass, Parea, Pmass, LWC). Note that
 the leaf water content, LWC, corresponds to (fresh weight - dry weight)
