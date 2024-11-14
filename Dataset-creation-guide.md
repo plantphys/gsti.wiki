@@ -456,7 +456,9 @@ the dataset. All you need is to include a file with the following columns:
 -   Rdark (the dark respiration value, in micromol m-2 s-1, which
     corresponds to the CO2 release from the leaf in the dark, at
     measurement temperature, reported as a positive value)
--   Tleaf\_Rdark, in degrees Celsius, the leaf temperature
+-   Tleaf\_Rdark, in degrees Celsius, the leaf temperature.
+
+As for A-Ci curves, don't forget to also include the raw gas exchange instrument output files.
 
 ## 7) Adding the leaf spectra data
 
