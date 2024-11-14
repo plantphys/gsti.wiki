@@ -301,7 +301,7 @@ preliminary steps are made in two R codes called
    <td style="text-align:left;"> kPa </td>
    <td style="text-align:left;"> micromol m-2 s-1 </td>
    <td style="text-align:left;"> degrees celcius </td>
-   <td style="text-align:left;"> mmol m-2 s-1 </td>
+   <td style="text-align:left;"> mol m-2 s-1 </td>
   </tr>
 </tbody>
 </table>
