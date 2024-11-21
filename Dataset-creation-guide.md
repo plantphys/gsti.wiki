@@ -228,10 +228,7 @@ scrub</td>
 
 ## 4) Adding the gas exchange A-C<sub>i</sub> data to the dataset folder
 
-The aim of this project is to include the raw A-C<sub>i</sub> data so
-that we can fit the curves and estimate V<sub>cmax</sub> using the same
-method for all datasets.
-
+The raw A-C<sub>i</sub> data must be included in each dataset folder. It can be included in any parsable format. 
 The final A-C<sub>i</sub> data to be used by the fitting procedure must
 meet certain requirements (see table below with the required column
 names). However, we don’t have hard requirements in the way to obtain
@@ -267,44 +264,11 @@ preliminary steps are made in two R codes called
 
 **Table 4 Required column names and units for A-Ci data**
 <table>
- <thead>
-  <tr>
-   <th style="text-align:left;"> SampleID </th>
-   <th style="text-align:left;"> SampleID_num </th>
-   <th style="text-align:left;"> Record </th>
-   <th style="text-align:left;"> A </th>
-   <th style="text-align:left;"> Ci </th>
-   <th style="text-align:left;"> Patm </th>
-   <th style="text-align:left;"> Qin </th>
-   <th style="text-align:left;"> Tleaf </th>
-   <th style="text-align:left;"> gsw </th>
-  </tr>
- </thead>
-<tbody>
-  <tr>
-   <td style="text-align:left;"> Identifier of the measured leaf </td>
-   <td style="text-align:left;"> Integer Identifier of the measured leaf </td>
-   <td style="text-align:left;"> Observation record number </td>
-   <td style="text-align:left;"> Net CO2 exchange per leaf area </td>
-   <td style="text-align:left;"> Intercellular CO2 concentration in air </td>
-   <td style="text-align:left;"> Atmospheric pressure </td>
-   <td style="text-align:left;"> In chamber photosynthetic flux density incident on the leaf in quanta per area </td>
-   <td style="text-align:left;"> Leaf surface temperature </td>
-   <td style="text-align:left;"> Stomatal conductance to water vapor per leaf area </td>
-  </tr>
-  <tr>
-   <td style="text-align:left;">  </td>
-   <td style="text-align:left;">  </td>
-   <td style="text-align:left;">  </td>
-   <td style="text-align:left;"> micromol m-2 s-1 </td>
-   <td style="text-align:left;"> micromol mol-1 </td>
-   <td style="text-align:left;"> kPa </td>
-   <td style="text-align:left;"> micromol m-2 s-1 </td>
-   <td style="text-align:left;"> degrees celcius </td>
-   <td style="text-align:left;"> mol m-2 s-1 </td>
-  </tr>
-</tbody>
-</table>
+<tr> <th> SampleID </th> <th> SampleID_num </th> <th> Record </th> <th> A </th> <th> Ci </th> <th> CO2s </th> <th> Patm </th> <th> Qin </th> <th> RHs </th> <th> Tleaf </th> <th> gsw </th>  </tr>
+  <tr> <td> Identifier of the measured leaf </td> <td> Integer Identifier of the measured leaf </td> <td> Observation record number </td> <td> Net CO2 exchange per leaf area </td> <td> Intercellular CO2 concentration in air </td> <td> CO2 concentration in wet air inside chamber </td> <td> Atmospheric pressure </td> <td> In chamber photosynthetic flux density incident on the leaf in quanta per area </td> <td> Relative humidity of air inside the chamber </td> <td> Leaf surface temperature </td> <td> Stomatal conductance to water vapor per leaf area </td> </tr>
+  <tr> <td>  </td> <td>  </td> <td>  </td> <td> micromol m-2 s-1 </td> <td> micromol mol-1 </td> <td> micromol mol-1 </td> <td> kPa </td> <td> micromol m-2 s-1 </td> <td> percent (0 - 100) </td> <td> degrees celcius </td> <td> mmol m-2 s-1 </td> </tr>
+   </table>
+
 
 ## 5) Fitting the A-C<sub>i</sub> data to estimate the photosynthetic traits
 
@@ -511,7 +475,7 @@ A code called **“4\_Import\_transform\_SampleDetails.R”** should be used
 to create a **‘SampleDetails’** dataframe with the following columns:
 
 **Table 6 Required SampleDetails dataframe**
-<table border=1>
+<table>
 <tr> <th> SampleID </th> <th> Dataset_name </th> <th> Site_name </th> <th> Species </th> <th> Sun_Shade </th> <th> Phenological_stage </th> <th> Photosynthetic_pathway </th> <th> Plant_type </th> <th> Soil </th> <th> LMA </th> <th> Narea </th> <th> Nmass </th> <th> Parea </th> <th> Pmass </th> <th> LWC </th>  </tr>
   <tr> <td> Identifier of the measured leaf </td> <td> Name of the dataset </td> <td> Name of the site </td> <td> Full species name, for example Cecropia insignis </td> <td> Was the leaf at the top of the canopy and usually receiving light (sun) or a shaded leaf? Choose between Sun, Shade or leave empty </td> <td> Leaf phenological stage (Young, Mature, Old) </td> <td> Leaf photosynthetic pathway (C3, C4, C2, CAM) </td> <td> Choose between Wild or Agricultural </td> <td> Please choose Natural, Pot, Managed, or Hydroponic soil </td> <td> Leaf dry mass per unit area in g m-2 </td> <td> Nitrogen content of leaf per unit leaf area in g m-2 </td> <td> Nitrogen content of leaf by dry mass in mg g-1 </td> <td> Phosphorus content of leaf per unit leaf area in g m-2 </td> <td> Phosophorus content of leaf by dry mass in mg g-1 </td> <td> Leaf water content. Percent water content of fresh leaf by mass in % (0-100) </td> </tr>
   <tr> <td> BNL20202 </td> <td> Davidson_et_al_2020 </td> <td> SLZ </td> <td> Cecropia insignis </td> <td> Sun </td> <td> Mature </td> <td> C3 </td> <td> Wild </td> <td> Natural </td> <td> 90.24 </td> <td> 2.35 </td> <td> 26 </td> <td> 0.27 </td> <td> 3 </td> <td> 62 </td> </tr>
