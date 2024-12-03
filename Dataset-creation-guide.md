@@ -497,8 +497,8 @@ the leaf water content, LWC, corresponds to (fresh weight - dry weight)
 
 For the species name, please write “Genus species”, for exemple
 Cercropia insignis. If you know the genus but not the species, write for
-example “Cecropia species”. If you do not know the genus, write “Family
-genus” for example (Urticaceae genus). If you don’t know anything, well
+example “Cecropia sp.”. If you do not know the genus, write “Family
+sp.” for example (Urticaceae sp.). If you don’t know anything, well
 you can write “Unknown”.
 
 The SampleDetails dataframe is stored in the Rdata file
